@@ -1,16 +1,28 @@
-# React + Vite
+# Textile Nexus — Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is the React frontend for Textile Nexus, a sales dashboard concept for monitoring textile business performance.
 
-Currently, two official plugins are available:
+## Stack
+- React 19 and Vite
+- React Router
+- Tailwind CSS
+- Recharts for data visualisation
+- Lucide React icons
+- Sonner notifications
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Development
+```bash
+npm install
+npm run dev
+```
 
-## React Compiler
+## Build and preview
+```bash
+npm run build
+npm run preview
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Run static checks with `npm run lint`.
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Notes
+The project is a frontend application. Connect it to the appropriate data source/API configuration before treating displayed dashboard figures as live business data.
